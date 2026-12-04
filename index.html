@@ -19,9 +19,22 @@ h2{margin:.6rem 0 .1rem;font-size:1.25rem}.d{font:12px "Courier New",monospace;c
 .p{font-size:1.1rem;font-style:italic;border-left:3px solid #b5651d;padding-left:.7rem;margin:.7rem 0 .3rem}
 #end{display:none}textarea{width:100%;box-sizing:border-box;min-height:6rem;font:1rem Georgia,serif;background:#fffaf0;border:1px solid #b9a57e;padding:.5rem}
 .sm{font-size:.8rem;color:#5a4a33}#end button{margin:.35rem .3rem 0 0;font-size:13px}
-</style></head><body><main>
+</style><style id="hero-img-css">
+.hero-img{margin:1.1rem auto 1.3rem;max-width:960px;padding:0 16px;box-sizing:border-box}
+.hero-img.hero-in{padding:0;max-width:none}
+#hero-img img{display:block;width:100%;height:auto;max-width:100%;max-height:min(60vh,440px);object-fit:contain;margin:0 auto;background:rgba(127,127,127,.14);border-radius:6px;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+.hero-img figcaption{font:.84rem/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;margin-top:.5rem;color:inherit;opacity:.88}
+.hero-img figcaption a{color:inherit;text-decoration:underline}
+@media print{#hero-img img{max-height:8cm;box-shadow:none}}
+</style>
+</head><body><main>
 <div class="k">Queenslander: Reopen the Records · The Station · The Count · a walk</div>
 <h1>The registers counted them. What did they leave out?</h1>
+<figure class="hero-img" id="hero-img">
+  <img src="assets/hero-queenslander-the-count.jpg?v=20261204h" width="1400" height="1074" alt="An old architectural plan in pencil and ink on pale paper, showing the outline and rooms of a long barrack building." fetchpriority="high" decoding="async">
+  <figcaption><span class="hero-lead">A plan of the prisoners’ barrack buildings at Moreton Bay, July 1839.</span> Unknown draughtsman, July 1839, Prisoners’ Barrack buildings, Moreton Bay (plan). Queensland State Archives. <a href="https://commons.wikimedia.org/wiki/File:Prisoners%27_Barrack_buildings,_Moreton_Bay,_July_1839.jpg" target="_blank" rel="noopener">Source page ↗</a>. Public domain.</figcaption>
+</figure>
+
 <div id="map"></div>
 <div class="bar"><button id="bk">‹ Back</button><span class="prog" id="pg"></span><button id="nx">Next ›</button></div>
 <div class="bar"><button id="wk" style="font-size:12px;background:#6b5636">◎ Walk mode: show where I am</button><span class="sm" id="ws"></span></div>
